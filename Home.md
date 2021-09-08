@@ -7,6 +7,10 @@ Reading CSV file:
 ![CSV](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%201.55.40%20PM.png)
 Graph showing number of articles:<br/>
 ![Number of articles](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%204.17.32%20PM.png)
+<br/>
+%of Articles in each category:<br/>
+![%of articles in each category](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%204.21.08%20PM.png)
+<br/>
 Step-03:
 I have removed all the extra data, converted the uppercase to lowercase and deleted all punctuations.
 Created X train,Y train and Xtest and Ytest datasets. Xtrain and Ytrain are used to predict the Xtest and Ytest.
