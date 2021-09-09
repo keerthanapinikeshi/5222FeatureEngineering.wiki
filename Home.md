@@ -1,6 +1,6 @@
 
 Step-01:<br/>
-I have taken three articles regarding three car companies and Autonomous. Copied the content to text file, Created three different folders each named Audi,BMW,Tesla. Then those three were combined and put into one CSV file(News_Dataset.csv)<br/>
+I have taken three articles regarding Autonomous cars. Copied the content to text file, created three different folders each named Audi,BMW,Tesla. Using RStudio I had converted the text file to CSV file.<br/>
 <br/>
 Step-02:<br/>
 The generated CSV file is loaded into jupyter to view the data as different plots and pickle file is generated.For creating plots we have installed altair packages.
