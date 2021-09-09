@@ -2,7 +2,7 @@
 Step-01:<br/>
 I have taken three articles regarding three car companies and Autonomous. Copied the content to text file, Created three different folders each named Audi,BMW,Tesla. Then those three were combined and put into one CSV file(News_Dataset.csv)<br/>
 Step-02:<br/>
-The generated CSV file is loaded into jupyter to view the data as different plots and pickle file is generated.
+The generated CSV file is loaded into jupyter to view the data as different plots and pickle file is generated.For creating plots we have installed altair packages.
 Reading CSV file:
 ![CSV](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%201.55.40%20PM.png)
 Graph showing number of articles:<br/>
