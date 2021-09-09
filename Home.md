@@ -27,6 +27,8 @@ Creation of test and train dataset:<br/>
 Step-04:
 Using Xtest,Ytest,Xtrain and Ytrain we tried to predict the accuracy but we are facing errors in this step. Below is the screenshot:<br/>
 ![RandomForestClassifier](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%209.50.36%20PM.png)<br/>
+Error we are facing:<br/>
+![Error](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%209.52.45%20PM.png)<br/>
  
 
  
