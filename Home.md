@@ -12,7 +12,7 @@ Graph showing number of articles:<br/>
 ![%of articles in each category](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%204.21.08%20PM.png)
 <br/>
 %No of letters in articles:<br/>
-
+![No of articles in category](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%209.16.45%20PM.png)<br/>
 Step-03:
 I have removed all the extra data, converted the uppercase to lowercase and deleted all punctuations.
 Created X train,Y train and Xtest and Ytest datasets. Xtrain and Ytrain are used to predict the Xtest and Ytest.
