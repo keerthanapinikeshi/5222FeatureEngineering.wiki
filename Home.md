@@ -3,7 +3,7 @@ Step-01:<br/>
 I have taken three articles regarding Autonomous cars. Copied the content to text file, created three different folders each named Audi,BMW,Tesla. Using RStudio I had converted the text file to CSV file.<br/>
 <br/>
 Step-02:<br/>
-The generated CSV file is loaded into jupyter to view the data as different plots and pickle file is generated.For creating plots we have installed altair packages.
+Using the generated CSV file loaded into jupyter, pickle files are generated. For creating plots we have installed altair packages and viewed the data.
 Reading CSV file:
 ![CSV](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%201.55.40%20PM.png)
 Graph showing number of articles:<br/>
