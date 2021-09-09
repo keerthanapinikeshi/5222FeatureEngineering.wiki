@@ -20,6 +20,8 @@ Creating a pickle file:<br/>
 Step-03:
 I have removed all the extra data, converted the uppercase to lowercase and deleted all punctuations.
 Created X train,Y train and Xtest and Ytest datasets. Xtrain and Ytrain are used to predict the Xtest and Ytest.
+Creation of test and train dataset:<br/>
+![Test and train dataset](https://github.com/keerthanapinikeshi/5222FeatureEngineering/blob/main/Screenshot%202021-09-08%20at%209.33.42%20PM.png)<br/>
 Step-04:
 Using Xtest,Ytest,Xtrain and Ytrain we tried to predict the accuracy but we are facing errors in this step. Below is the screenshot:
  
