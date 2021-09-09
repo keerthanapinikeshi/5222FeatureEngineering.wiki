@@ -1,6 +1,6 @@
 
 Step-01:<br/>
-I have taken three articles regarding Autonomous cars. Copied the content to text file, created three different folders each named Audi,BMW,Tesla. Using RStudio I had converted the text file to CSV file.<br/>
+I have taken three articles regarding Autonomous cars. Copied the content to text file, created three different folders each named Audi,BMW,Tesla. Using RStudio I had converted the three text files to a single CSV file.<br/>
 <br/>
 Step-02:<br/>
 Using the generated CSV file loaded into jupyter, pickle files are generated. For creating plots we have installed altair packages and viewed the data.
